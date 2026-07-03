@@ -1,0 +1,14 @@
+# Python / backend
+backend/.venv/
+backend/__pycache__/
+backend/flaskr/__pycache__/
+*.pyc
+
+# Node / frontend
+frontend/node_modules/
+frontend/build/
+npm-debug.log*
+
+# Misc
+.DS_Store
+*.log
